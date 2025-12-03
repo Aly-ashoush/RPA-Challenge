@@ -1,0 +1,6 @@
+{
+  "Name": "ACME Account Verification Automation",
+  "ProjectType": "Process",
+  "Description": "RPA Challenge : download Excel File , read each row in excel and write in website to create account",
+  "MainFile": "Main.xaml"
+}
